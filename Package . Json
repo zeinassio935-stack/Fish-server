@@ -1,8 +1,0 @@
-{
-  "name": "fish-fish-fruits-servidor",
-  "version": "1.0.0",
-  "description": "Servidor do modo online (salas com nome e senha, inimigos compartilhados e evento secreto Joao Lucas). Sem dependencias.",
-  "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
-}
